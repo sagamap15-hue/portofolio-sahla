@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --color-pink-soft: #FCE4EC;
+  --color-pink-bubble: #F5C2D3;
+  --color-pink-hot: #D97E9E;
+  --color-sage-light: #DCEDE2;
+  --color-sage-mid: #A9CBB7;
+  --color-forest: #2F483E;
+  --color-cream-pink: #FCF8F9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, .font-marker {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+  }
+}
+
+.scrapbook-grid-bg {
+  background-color: #FCF8F9;
+  background-image:
+    radial-gradient(#E8B8C8 0.9px, transparent 0.9px),
+    radial-gradient(#B5CEBF 0.9px, #FCF8F9 0.9px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.scrapbook-card {
+  border: 2px solid #2F483E;
+  box-shadow: 5px 5px 0px rgba(47, 72, 62, 0.2);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scrapbook-card:hover {
+  box-shadow: 8px 8px 0px rgba(47, 72, 62, 0.26);
+}
+
+.sticker-btn {
+  border: 2px solid #2F483E;
+  box-shadow: 3px 3px 0px rgba(47, 72, 62, 0.24);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+.sticker-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px rgba(47, 72, 62, 0.28);
+}
+
+.sticker-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px rgba(47, 72, 62, 0.24);
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 28s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 30s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-left,
+  .animate-marquee-right {
+    animation: none;
+  }
+}
