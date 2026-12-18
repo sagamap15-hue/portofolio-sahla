@@ -47,7 +47,7 @@ export function Navbar() {
             href="#kontak"
             className="hidden md:inline-flex items-center justify-center rounded-full border-2 border-[#2F483E] bg-[#F5C2D3] px-4 py-1.5 text-sm font-semibold text-[#2F483E] whitespace-nowrap shrink-0 shadow-[2px_2px_0px_rgba(47,72,62,0.2)] hover:bg-[#FCE4EC] hover:-translate-y-0.5 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2F483E]"
           >
-            Say Hi!
+            Kontak
           </a>
 
           <button
@@ -91,7 +91,7 @@ export function Navbar() {
                   onClick={handleLinkClick}
                   className="sticker-btn flex min-h-[44px] w-full items-center justify-center rounded-xl bg-[#F5C2D3] px-4 py-2.5 text-base font-semibold text-[#2F483E]"
                 >
-                  Say Hi!
+                  Kontak
                 </a>
               </li>
             </ul>

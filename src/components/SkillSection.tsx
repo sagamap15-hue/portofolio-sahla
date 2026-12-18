@@ -18,14 +18,14 @@ export function SkillSection() {
         >
           <div>
             <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-              bekal aku sehari-hari
+              kemampuan &amp; tools
             </p>
             <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
-              Skill & <span className="italic text-[#7FA690]">Software</span>
+              Skill &amp; <span className="italic text-[#7FA690]">Software</span>
             </h2>
           </div>
           <p className="max-w-md text-sm md:text-base text-[#2F483E]/80">
-            Skill sama aplikasi yang paling sering aku pakai buat garap konten dari ide awal sampai siap tayang.
+            Skill dan aplikasi yang biasa aku pakai untuk bikin konten, foto, dan desain dari awal sampai siap upload.
           </p>
         </motion.div>
       </div>
@@ -104,7 +104,7 @@ export function SkillSection() {
             <BoltSticker className="pointer-events-none absolute -top-4 -right-3 w-10 h-10" floatDelay={0.3} />
             <h3 className="font-marker text-2xl md:text-3xl font-semibold text-[#2F483E]">Hard Skill</h3>
             <p className="mt-1 text-sm text-[#2F483E]/78">
-              Hal-hal yang paling sering aku kerjain di project & organisasi:
+              Skill utama yang sering dipakai di project dan organisasi:
             </p>
             <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
               {HARD_SKILLS.map((skill, idx) => (
@@ -133,7 +133,7 @@ export function SkillSection() {
             <SpiralDoodle className="pointer-events-none absolute -bottom-4 -right-3 w-11 h-11" floatDelay={0.5} />
             <h3 className="font-marker text-2xl md:text-3xl font-semibold text-[#2F483E]">Software Andalan</h3>
             <p className="mt-1 text-sm text-[#2F483E]/78">
-              Tools yang selalu kebuka tiap kali desain, edit foto-video, atau rapihin dokumen:
+              Aplikasi yang biasa dipakai untuk desain, edit foto-video, dan dokumen:
             </p>
             <ul className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
               {SOFTWARE_TOOLS.map((tool, idx) => (

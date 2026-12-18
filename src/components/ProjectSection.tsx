@@ -40,14 +40,14 @@ export function ProjectSection({ onOpenLightbox }: ProjectSectionProps) {
       >
         <div>
           <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-            karya yang udah pernah aku garap
+            daftar project
           </p>
           <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
             Project <span className="italic text-[#C56789]">Pilihan</span>
           </h2>
         </div>
         <p className="max-w-md text-sm md:text-base text-[#2F483E]/80">
-          Enam project favorit aku nih—klik kartunya buat kepoin detail tugas, tools, sama dokumentasinya!
+          Enam project yang pernah aku kerjakan. Klik kartu untuk lihat detail tugas, tools, dan dokumentasinya.
         </p>
       </motion.div>
 
@@ -120,7 +120,7 @@ export function ProjectSection({ onOpenLightbox }: ProjectSectionProps) {
                   {project.tools.join(' · ')}
                 </span>
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#2F483E] shrink-0 group-hover:translate-x-0.5 transition-transform">
-                  Kepoin detail
+                  Lihat detail
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </div>
@@ -199,7 +199,7 @@ export function ProjectSection({ onOpenLightbox }: ProjectSectionProps) {
               {/* Tasks Breakdown */}
               <div className="mt-6 rounded-2xl border border-[#2F483E]/60 bg-[#FFFCFD] p-5">
                 <h4 className="font-mono text-xs font-bold text-[#2F483E]/70">
-                  yang aku kerjain di sini
+                  rincian tugas
                 </h4>
                 <ul className="mt-3 space-y-2.5">
                   {selectedProject.tasks.map((task, tIdx) => (
@@ -225,7 +225,7 @@ export function ProjectSection({ onOpenLightbox }: ProjectSectionProps) {
               {/* Project Visuals */}
               <div className="mt-6">
                 <h4 className="font-mono text-xs font-bold text-[#2F483E]/70 mb-3">
-                  intip dokumentasinya
+                  dokumentasi
                 </h4>
                 <div
                   className={`grid gap-4 ${

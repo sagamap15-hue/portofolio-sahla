@@ -43,7 +43,7 @@ export function HobbyFeedSection({ onOpenLightbox }: HobbyFeedSectionProps) {
           <div className="lg:col-span-5 space-y-5">
             <div>
               <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-                iseng yang malah jadi hobi
+                hobi
               </p>
               <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
                 Upload <span className="italic text-[#C56789]">Feeds IG</span>
@@ -51,10 +51,9 @@ export function HobbyFeedSection({ onOpenLightbox }: HobbyFeedSectionProps) {
             </div>
 
             <p className="text-sm md:text-base leading-relaxed text-[#2F483E]/88">
-              Di luar urusan kampus &amp; project, aku paling hobi nge-kurasi dan upload feeds Instagram pribadi—udah tembus{' '}
-              <strong className="font-semibold text-[#2F483E] tabular-nums">426 postingan</strong>! Dari photobooth bareng
-              temen, jalan ke galeri seni, sampai momen random sehari-hari, rasanya seru aja nyimpen semuanya kayak buku
-              harian digital.
+              Di luar kegiatan kampus dan project, aku punya hobi menyusun dan upload feeds Instagram pribadi. Sampai
+              sekarang sudah ada <strong className="font-semibold text-[#2F483E] tabular-nums">426 postingan</strong>{' '}
+              berisi foto bareng teman, kunjungan galeri, sampai dokumentasi kegiatan sehari-hari.
             </p>
 
             {/* Bio Snippet Frame */}

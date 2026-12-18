@@ -20,7 +20,7 @@ export function GallerySection({ onOpenLightbox }: GallerySectionProps) {
       >
         <div>
           <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-            momen random dari lensa aku
+            kumpulan hasil foto
           </p>
           <div className="flex items-center gap-3">
             <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
@@ -30,7 +30,7 @@ export function GallerySection({ onOpenLightbox }: GallerySectionProps) {
           </div>
         </div>
         <p className="max-w-md text-sm md:text-base text-[#2F483E]/80">
-          Kumpulan jepretan random tapi sayang kalau cuma ngendon di galeri—tap aja fotonya kalau mau lihat gede!
+          Beberapa hasil foto dari kegiatan, jalanan, dan sudut kampus. Klik foto untuk melihat ukuran penuh.
         </p>
       </motion.div>
 

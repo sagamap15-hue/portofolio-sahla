@@ -36,7 +36,7 @@ export function HeroSection() {
             transition={{ duration: 0.4 }}
             className="font-mono text-xs md:text-sm font-bold text-[#2F483E]/75 mb-3"
           >
-            haii, main sini ke portofolio aku
+            Halo, ini portofolio aku
           </motion.p>
 
           {/* Letter-by-letter Animated PORTOFOLIO Title in Soft Fraunces */}
@@ -97,7 +97,7 @@ export function HeroSection() {
               <span className="font-semibold underline decoration-[#A9CBB7] decoration-[3px] underline-offset-4">
                 {OWNER_PROFILE.university}
               </span>
-              . Suka banget main di dunia konten sosmed, motret momen candid, sama ngedit visual yang enak diliat dan nggak ngebosenin.
+              . Minat di konten media sosial, foto, dan desain visual untuk kebutuhan publikasi maupun promosi.
             </p>
           </div>
 
@@ -219,19 +219,19 @@ export function HeroSection() {
       >
         <div className="text-center md:text-left">
           <p className="font-marker text-2xl md:text-3xl font-semibold text-[#2F483E] tabular-nums">6+</p>
-          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Project seru bareng tim</p>
+          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Project &amp; kegiatan kampus</p>
         </div>
         <div className="text-center md:text-left">
           <p className="font-marker text-2xl md:text-3xl font-semibold text-[#2F483E] tabular-nums">2023–Now</p>
-          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Masih aktif pegang IG</p>
+          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Admin media sosial aktif</p>
         </div>
         <div className="text-center md:text-left">
           <p className="font-marker italic text-2xl md:text-3xl font-semibold text-[#2F483E]">UNJ</p>
-          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Humas & Komdig</p>
+          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Humas &amp; Komdig</p>
         </div>
         <div className="text-center md:text-left">
           <p className="font-marker italic text-2xl md:text-3xl font-semibold text-[#2F483E]">Jakarta</p>
-          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Gas kalau mau collab!</p>
+          <p className="text-xs md:text-sm font-medium text-[#2F483E]/80">Terbuka untuk kerja sama</p>
         </div>
       </motion.div>
     </section>

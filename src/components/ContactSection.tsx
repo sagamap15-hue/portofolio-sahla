@@ -33,14 +33,14 @@ export function ContactSection() {
         <SparkleDoodle className="pointer-events-none hidden sm:block absolute bottom-6 right-10 w-11 h-11" floatDelay={0.3} />
 
         <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-          ngobrol yuk, jangan malu
+          kontak
         </p>
         <h2 className="mt-2 font-marker text-4xl md:text-6xl font-semibold tracking-tight text-[#2F483E] text-balance">
           Makasih udah <span className="italic text-[#C56789]">mampir!</span>
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-base md:text-lg leading-relaxed text-[#2F483E]/85">
-          Kalau butuh temen buat bikin konten, pegang sosmed, dokumentasi acara, atau project seru lainnya,
-          langsung sapa aja lewat DM Instagram atau email ya. Santai banget!
+          Kalau butuh teman untuk bikin konten, kelola media sosial, dokumentasi acara, atau kerja sama lainnya, silakan
+          hubungi lewat DM Instagram atau email di bawah ini.
         </p>
 
         {/* Action Buttons */}

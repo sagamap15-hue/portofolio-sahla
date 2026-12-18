@@ -98,11 +98,11 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: '@ngakarya',
     period: 'Komunitas Seni & Ruang Publik',
     summary:
-      'Asli seru banget bisa turun langsung bareng teman-teman @ngakarya. Di sini aku ikut ngecat mural bareng warga di Kata Tembok, terus nemenin adik-adik gambar di Kelas Canvas sampai karya mereka dipajang di pameran Saling Sangga.',
+      'Jadi volunteer di komunitas @ngakarya. Ikut ngecat mural bareng di kegiatan Kata Tembok, mendampingi anak-anak di Kelas Canvas, dan ikut dalam pameran instalasi ruang publik Saling Sangga.',
     highlights: [
-      'Ikut Kata Tembok: ngecat mural bareng di ruang publik biar temboknya makin berwarna.',
-      'Nemenin anak-anak di Kelas Canvas buat gambar dan main warna bareng.',
-      'Ikut bagian di pameran instalasi ruang publik Saling Sangga.',
+      'Ikut kegiatan Kata Tembok: ngecat mural bareng di ruang publik.',
+      'Mendampingi anak-anak di Kelas Canvas saat menggambar dan mewarnai.',
+      'Terlibat di pameran instalasi ruang publik Saling Sangga.',
     ],
     accent: 'pink',
     rotateClass: 'md:-rotate-1',
@@ -170,12 +170,12 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: '@appremium.gamaak',
     period: '2023 – sekarang',
     summary:
-      'Dari 2023 sampai sekarang aku masih pegang akun jualan apk premium ini. Kerjaannya ya seputar bikin konten promo biar nggak sepi, balesin DM & WA customer dengan cepat, sama jaga akunnya tetap aktif dan trusted.',
+      'Admin akun jualan apk premium dari 2023 sampai sekarang. Tugasnya bikin konten promosi, membalas pesan pelanggan, dan menjaga akun tetap aktif.',
     highlights: [
-      'Jaga akun Instagram tiap hari biar feed & highlight tetap rapi dan niat.',
-      'Bikin dan upload konten promo yang santai tapi bikin orang kepo buat order.',
-      'Balesin chat customer lewat DM Instagram & WhatsApp dengan ramah dan gercep.',
-      'Bikin akun makin hidup lewat interaksi yang nyambung sama audiens.',
+      'Kelola akun Instagram harian, termasuk kerapian feed dan highlight.',
+      'Bikin dan upload konten promosi.',
+      'Melayani pelanggan lewat DM Instagram dan WhatsApp dengan cepat dan ramah.',
+      'Menjaga interaksi akun agar tetap aktif.',
     ],
     accent: 'green',
     rotateClass: 'md:rotate-1',
@@ -193,11 +193,11 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: '@sman109_jkt',
     period: '2024',
     summary:
-      'Waktu 2024 aku dipercaya ikut megang akun resmi SMAN 109 Jakarta. Tugasnya bikin konten info sekolah biar nggak kaku, nyusun caption yang enak dibaca, plus turun langsung moto dan bikin Reels tiap ada kegiatan sekolah.',
+      'Dipercaya menjadi admin Instagram resmi SMAN 109 Jakarta selama 2024. Tugasnya bikin konten informasi sekolah, menulis caption, serta foto dan bikin Reels saat ada kegiatan sekolah.',
     highlights: [
-      'Bikin konten informasi sekolah yang gampang dipahami siswa dan orang tua.',
-      'Nyusun caption yang rapi, jelas, tapi tetap terasa hangat.',
-      'Dokumentasi foto dan video tiap kegiatan sekolah buat arsip & postingan.',
+      'Bikin konten informasi sekolah yang jelas untuk siswa dan orang tua.',
+      'Menulis caption postingan yang rapi dan mudah dibaca.',
+      'Dokumentasi foto dan video setiap kegiatan sekolah untuk arsip dan postingan.',
     ],
     accent: 'pink',
     rotateClass: 'md:-rotate-1',
@@ -220,12 +220,12 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Divisi Publikasi, Dokumentasi, dan Desain (PDD)',
     year: '2026',
     summary:
-      'Ikut bantu ramein Festival Anak Desa Pendidikan di divisi PDD. Dari nyiapin konten promosi buat sosmed sampai ngedesain materi visual sebelum dan pas acaranya jalan.',
+      'Divisi PDD di Festival Anak Desa Pendidikan. Fokusnya menyiapkan konten promosi untuk media sosial dan mendukung kebutuhan visual sebelum maupun selama acara.',
     tasks: [
-      { detail: 'Bikin konten promosi buat media sosial acara.' },
+      { detail: 'Bikin konten promosi untuk media sosial acara.' },
       { detail: 'Desain banner dan materi publikasi kegiatan.' },
-      { detail: 'Bantu nyebarin info acara biar makin banyak yang tau.' },
-      { detail: 'Support kebutuhan visual sebelum & selama acara berlangsung.' },
+      { detail: 'Bantu menyebarkan informasi acara.' },
+      { detail: 'Dukung kebutuhan visual sebelum dan selama kegiatan.' },
     ],
     tools: ['Canva', 'CapCut'],
     accent: 'pink',
@@ -253,13 +253,13 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Dokumentasi Konten Instagram',
     year: '2026',
     summary:
-      'Bagian tim sat-set dokumentasi konten IG pas hari-H INTEREST 2026. Ambil foto & video, edit cepat, langsung upload real-time biar keseruan acaranya langsung masuk timeline.',
+      'Tim dokumentasi konten Instagram saat hari acara INTEREST 2026. Ambil foto dan video, edit, lalu upload secara real-time selama acara berlangsung.',
     tasks: [
-      { detail: 'Dokumentasi seluruh rangkaian acara di hari-H.' },
-      { detail: 'Ambil foto & video buat kebutuhan publikasi.' },
+      { detail: 'Dokumentasi seluruh rangkaian kegiatan di hari acara.' },
+      { detail: 'Ambil foto dan video untuk publikasi.' },
       { detail: 'Bikin dan upload konten Instagram secara real-time.' },
-      { detail: 'Susun caption dan pilih visual yang paling pas.' },
-      { detail: 'Bantu bagiin info acara ke peserta & audiens.' },
+      { detail: 'Susun caption dan pilih visual yang sesuai.' },
+      { detail: 'Bantu menyebarkan informasi acara ke peserta dan audiens.' },
     ],
     tools: ['CapCut', 'Instagram'],
     accent: 'green',
@@ -282,21 +282,21 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Script Writer · Camera Person 2 · Video Editor',
     year: '2025',
     summary:
-      'Project produksi video bareng tim dan aku kebagian tiga role sekaligus: nulis naskah, bantuin shoot (sekalian dokumentasi behind the scene!), sampai editing akhir biar siap tayang.',
+      'Proyek produksi video bareng tim dengan tiga peran sekaligus: menulis naskah, membantu pengambilan gambar dan dokumentasi behind the scene, serta mengedit video sampai siap tayang.',
     tasks: [
       {
         label: 'Script Writer',
         detail:
-          'Nyusun ide dan konsep video, terus nulis naskah sama alur cerita yang enak diikutin.',
+          'Menyusun ide, konsep, naskah, dan alur cerita video.',
       },
       {
         label: 'Camera Person 2',
-        detail: 'Bantu ambil gambar, atur komposisi dan sudut kamera sesuai adegan.',
+        detail: 'Membantu pengambilan gambar serta mengatur komposisi dan sudut kamera.',
       },
       {
         label: 'Video Editor',
         detail:
-          'Gabungin footage, tambah teks, transisi, audio, sampai elemen visual biar siap upload.',
+          'Menggabungkan footage, menambah teks, transisi, audio, dan elemen visual sampai video siap publish.',
       },
     ],
     tools: ['CapCut'],
@@ -325,12 +325,12 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Publikasi, Dokumentasi, dan Editor',
     year: '2025',
     summary:
-      'Kegiatan sosialisasi "Mimpi" bareng adik-adik TPA Nurul Akbar—hangat dan seru banget! Aku dokumentasiin dari awal sampai kelar, terus edit jadi video YouTube & bahan laporan acara.',
+      'Kegiatan sosialisasi "Mimpi" bersama anak-anak TPA Nurul Akbar. Aku mendokumentasikan acara dari awal sampai selesai, lalu mengeditnya menjadi video YouTube dan bahan laporan kegiatan.',
     tasks: [
       { detail: 'Dokumentasi seluruh rangkaian kegiatan dari awal sampai selesai.' },
-      { detail: 'Ambil foto & video buat kebutuhan publikasi dan arsip.' },
-      { detail: 'Edit video dokumentasi jadi konten yang seru dan gampang dipahami.' },
-      { detail: 'Bantu sajikan dokumentasi buat sosmed dan laporan acara.' },
+      { detail: 'Ambil foto dan video untuk publikasi dan arsip.' },
+      { detail: 'Edit video dokumentasi menjadi konten yang jelas dan informatif.' },
+      { detail: 'Menyiapkan dokumentasi untuk media sosial dan laporan acara.' },
     ],
     tools: ['CapCut', 'Canva'],
     accent: 'green',
@@ -353,15 +353,15 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Staff PDD (Publikasi, Dekorasi & Dokumentasi)',
     year: '2025',
     summary:
-      'Pengalaman paling hectic tapi nagih jadi Staff PDD PKKMB FISH UNJ. Dari pegang akun resmi, live report di IG Story, motret & rekam di lapangan, sampai bikin Reels seru buat maba.',
+      'Menjadi Staff PDD di PKKMB FISH UNJ 2025. Tugasnya mengelola akun Instagram resmi, live report di IG Story, foto dan rekam kegiatan di lapangan, serta membuat konten Reels untuk peserta.',
     tasks: [
       {
         label: 'Pengelolaan Akun',
-        detail: 'Upload info penting dan konten kegiatan di akun resmi PKKMB FISH UNJ.',
+        detail: 'Upload informasi dan konten kegiatan di akun resmi PKKMB FISH UNJ.',
       },
       {
         label: 'Live Report',
-        detail: 'Update momen acara langsung lewat Instagram Story.',
+        detail: 'Update jalannya acara langsung lewat Instagram Story.',
       },
       {
         label: 'Dokumentasi',
@@ -369,7 +369,7 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         label: 'Pembuatan Konten',
-        detail: 'Bikin & ngembangin konten kreatif buat publikasi PKKMB FISH.',
+        detail: 'Membuat dan mengembangkan konten untuk publikasi PKKMB FISH.',
       },
     ],
     tools: ['Canva', 'CapCut', 'Instagram'],
@@ -403,11 +403,11 @@ export const PROJECTS: ProjectItem[] = [
     role: 'Publikasi, Dokumentasi, dan Editor',
     year: '2025',
     summary:
-      'Ikut di balik campaign outfit-repeating "WearLoop" (@wearloop5). Aku bantu nyari konsep video yang relate sama anak muda, ngedit semua videonya, sampai upload ke feed.',
+      'Tim media sosial untuk campaign "WearLoop" (@wearloop5). Tugasnya menyusun konsep video, mengedit seluruh video campaign, dan mengupload konten ke feed.',
     tasks: [
-      { detail: 'Edit semua video campaign biar ritmenya enak ditonton.' },
+      { detail: 'Edit seluruh video konten campaign.' },
       { detail: 'Bikin konsep video bertema rewear, restyle, repeat.' },
-      { detail: 'Upload konten video dan jaga tampilan feed tetap rapi.' },
+      { detail: 'Upload konten video dan menjaga kerapian feed.' },
     ],
     tools: ['CapCut', 'Canva'],
     accent: 'green',
@@ -443,21 +443,21 @@ export const GALLERY_PHOTOS: PhotoItem[] = [
     id: 'gal-photo-3',
     src: '/images/photo_3.jpg',
     alt: 'Penjual kerak telor khas Betawi Setu Babakan sedang memasak di malam hari',
-    caption: 'Kerak telor Setu Babakan, klasik banget',
+    caption: 'Kerak telor Setu Babakan',
     category: 'Kuliner & Street',
   },
   {
     id: 'gal-photo-4',
     src: '/images/photo_4.jpg',
     alt: 'Langit senja oranye di atas deretan mobil saat macet sore hari',
-    caption: 'Golden hour di tengah macet sore',
+    caption: 'Langit senja di jalanan sore',
     category: 'Golden Hour',
   },
   {
     id: 'gal-photo-5',
     src: '/images/photo_5.jpg',
     alt: 'Pengunjung muda berinteraksi hangat di dalam galeri suvenir',
-    caption: 'Candid seru pas jalan di galeri',
+    caption: 'Suasana pengunjung di galeri',
     category: 'Candid',
   },
   {

@@ -23,14 +23,14 @@ export function ExperienceSection({ onOpenLightbox }: ExperienceSectionProps) {
       >
         <div>
           <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-            jejak seru di lapangan &amp; sosmed
+            riwayat pengalaman
           </p>
           <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
             Pengalaman <span className="italic text-[#7FA690]">Aku</span>
           </h2>
         </div>
         <p className="max-w-md text-sm md:text-base text-[#2F483E]/80">
-          Dari ngecat mural bareng warga sampai megang akun IG jualan &amp; sekolah—klik aja fotonya kalau mau lihat lebih dekat!
+          Pengalaman volunteer dan mengelola akun Instagram. Klik foto untuk melihat ukuran penuh.
         </p>
       </motion.div>
 

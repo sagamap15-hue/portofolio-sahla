@@ -51,7 +51,7 @@ export function AboutSection() {
           {/* Copy Column */}
           <div className="md:col-span-7">
             <p className="font-mono text-xs md:text-sm font-bold text-[#C56789]">
-              kenalan dikit yuk
+              profil singkat
             </p>
             <h2 className="mt-1 font-marker text-3xl md:text-5xl font-semibold tracking-tight text-[#2F483E] text-balance">
               About <span className="italic text-[#C56789]">Me</span>
@@ -70,15 +70,15 @@ export function AboutSection() {
                 <span className="font-medium bg-[#FCE4EC] px-1.5 py-0.5 rounded-md text-[#2F483E]">
                   fotografi, media sosial, content creation, dan desain visual
                 </span>
-                . Udah sering megang akun sosmed, nyiapin ide konten digital, sampai motret & ngedit foto-video buat
-                promosi dan publikasi acara. Santai kok diajak kerja bareng, yang penting hasil tetap niat dan beres!
+                . Aku terbiasa mengelola akun media sosial, menyiapkan ide konten digital, foto, dan mengedit foto maupun
+                video untuk promosi dan publikasi acara.
               </p>
             </div>
 
             {/* Clean Unboxed Focus List */}
             <div className="mt-6 border-t-2 border-dashed border-[#2F483E]/20 pt-5">
               <p className="font-mono text-xs font-bold text-[#2F483E]/65 mb-2">
-                yang lagi sering aku kulik
+                bidang yang diminati
               </p>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm md:text-base font-medium text-[#2F483E]">
                 {INTERESTS.map((item, idx) => (
